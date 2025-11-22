@@ -28,6 +28,6 @@
   
 ## [[5.4.2 Adding and Removing Property Managers | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.2-Adding-and-Removing-Property-Managers ]]
  
-## [[Interfaces | Interfaces ]]
+## [[Interfaces | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/Interfaces ]]
 
 
