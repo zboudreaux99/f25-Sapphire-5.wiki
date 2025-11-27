@@ -22,7 +22,7 @@ UNDER CONSTRUCTION
  
 [[5.4.1 Adding and Remove Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.1-Adding-and-Remove-Properties]]
   
-[[5.4.1 Adding and Removing Property Managers | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.2-Adding-and-Removing-Property-Managers ]]
+[[5.4.2 Adding and Removing Property Managers | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.2-Adding-and-Removing-Property-Managers ]]
  
 [[5.5 How to view noise levels | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.5-How-to-view-noise-levels ]]
   
