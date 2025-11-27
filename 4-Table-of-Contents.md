@@ -6,7 +6,7 @@ UNDER CONSTRUCTION
   
 [[ 2. References | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/2-References ]]
   
-[[3. Glossary & Definitions | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/3.-Glossary-&-Definitions ]]
+[[3. Glossary & Definitions | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/3-Glossary-&-Definitions]]
   
 [[5.1 How to log in | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.1-How-to-log-in ]]
  
