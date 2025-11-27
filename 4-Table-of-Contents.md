@@ -4,7 +4,7 @@ UNDER CONSTRUCTION
 
 [[Home|https://github.com/zboudreaux99/f25-Sapphire-5/wiki]]
   
-[[ 2. References | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/2.-References ]]
+[[ 2. References | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/2-References ]]
   
 [[3. Glossary & Definitions | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/3.-Glossary-&-Definitions ]]
   
