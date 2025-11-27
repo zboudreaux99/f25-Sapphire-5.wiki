@@ -16,18 +16,20 @@ UNDER CONSTRUCTION
     
 [[5.3 Adding or Removing Tenants from Units | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.-Adding-or-Removing-Tenants-from-Units ]]
  
-[[5.3.1 View Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.1-View-Properties ]]
+[[5.3.1 How to View Tenant Information | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.1-How-to-View-Tenant-Information ]]
   
-[[5.3.2 Adding or Removing Tenants | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.2-Adding-or-Removing-Tenants-from-Units ]]
+[[5.4 View Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4-View-Properties ]]
  
-[[5.3.3 How to View Tenant Information | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.3-How-to-View-Tenant-Information ]]
+[[5.4.1 Adding and Remove Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.1-Adding-and-Remove-Properties]]
   
-[[5.4.1 Adding and Remove Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.1-Adding-and-Remove-Properties ]]
+[[5.4.1 Adding and Removing Property Managers | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.2-Adding-and-Removing-Property-Managers ]]
  
-[[5.4.1 Sensor Simulation | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.1-Sensor-Simulation ]]
+[[5.5 How to view noise levels | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.5-How-to-view-noise-levels ]]
   
-[[5.4.2 Adding and Removing Property Managers | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.2-Adding-and-Removing-Property-Managers ]]
+[[5.5.1 Sensor Readings | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.5.1-Sensor-Readings ]]
  
-[[Interfaces | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/Interfaces ]] 
+[[5.6 How To Report | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.6-How-To-Report ]] 
+
+[[5.7 Interface Summary | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.7-Interface-Summary ]] 
 
 
