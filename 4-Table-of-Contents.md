@@ -13,10 +13,8 @@ UNDER CONSTRUCTION
 [[5.2.1 Redeem Rewards | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.2.1-Redeem-Rewards ]]
  
 [[5.2.2 Creating & Assigning Rewards | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.2.2-Creating-&-Assigning-Rewards]]
-  
-[[5.2.3 Creating & Assigning Rewards | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.2.3-Creating-&-Assigning-Rewards ]]
-  
-[[5.2.3 How to view noise levels | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.2.3-How-to-view-noise-levels ]]
+    
+[[5.3 Adding or Removing Tenants from Units | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.-Adding-or-Removing-Tenants-from-Units ]]
  
 [[5.3.1 View Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.1-View-Properties ]]
   
