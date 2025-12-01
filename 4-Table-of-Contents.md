@@ -1,4 +1,4 @@
-## **Author:** Priscilla Coo
+## **Author:** Priscilla Cook
 
 ## [[Home|https://github.com/zboudreaux99/f25-Sapphire-5/wiki]]
   
