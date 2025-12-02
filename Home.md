@@ -22,6 +22,6 @@ Sapphire Sound combines hardware sensors with a web application to provide objec
 Our vision was to create a more peaceful, quiet, and respectful living environment where disputes are resolved through transparent data and ethical technology rather than personal conflicts
 
 ### Getting Started
-If you want to learn more about Sapphire Sound and see how it works, reference our [Table of Contents](https://github.com/zboudreaux99/f25-Sapphire-5/wiki/3-Glossary-&-Definitions) to see how you can use it.
+If you want to learn more about Sapphire Sound and see how it works, reference our [Table of Contents](https://github.com/zboudreaux99/f25-Sapphire-5/wiki/4-Table-of-Contents) to see how you can use it.
 
 
