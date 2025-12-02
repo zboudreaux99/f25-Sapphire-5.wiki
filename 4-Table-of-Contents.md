@@ -12,7 +12,7 @@
  
 ## [[5.2.2 Creating & Assigning Rewards | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.2.2-Creating-&-Assigning-Rewards]]
     
-## [[5.3 Adding or Removing Tenants from Units | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.-Adding-or-Removing-Tenants-from-Units ]]
+## [[5.3 Adding or Removing Tenants from Units | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3-Adding-or-Removing-Tenants-from-Units ]]
  
 ## [[5.3.1 How to View Tenant Information | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.3.1-How-to-View-Tenant-Information ]]
   
