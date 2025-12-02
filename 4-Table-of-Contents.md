@@ -2,9 +2,9 @@
 
 ## [[Home|https://github.com/zboudreaux99/f25-Sapphire-5/wiki]]
   
-## [[ 2. References | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/2-References ]]
+## [[2 References | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/2-References ]]
   
-## [[3. Glossary & Definitions | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/3-Glossary-&-Definitions]]
+## [[3 Glossary & Definitions | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/3-Glossary-&-Definitions]]
   
 ## [[5.1 How to log in | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.1-How-to-log-in ]]
  
@@ -18,11 +18,11 @@
   
 ## [[5.4 View Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4-View-Properties ]]
  
-## [[5.4.1 Adding and Remove Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.1-Adding-and-Remove-Properties]]
+## [[5.4.1 Adding and Removing Properties | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.1-Adding-and-Remove-Properties]]
   
 ## [[5.4.2 Adding Units to a Property | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.4.2-Adding-Units-to-a-Property ]]
  
-## [[5.5 How to view noise levels | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.5-How-to-view-noise-levels ]]
+## [[5.5 How to View Noise Levels | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.5-How-to-view-noise-levels ]]
   
 ## [[5.5.1 Sensor Readings | https://github.com/zboudreaux99/f25-Sapphire-5/wiki/5.5.1-Sensor-Readings ]]
  
